@@ -1,12 +1,29 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { FormsModule } from '@angular/forms';
+import { FilterUsersPipe } from './pipes/filter-users.pipe';
+
+type User = {
+  name: string;
+  email: string;
+  role: string;
+};
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [FormsModule, FilterUsersPipe],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
 export class AppComponent {
-  title = 'tabla-filtros';
+
+  filterText = '';
+
+  users: User[] = [
+    { name: 'Juan Pérez', email: 'juan@mail.com', role: 'Admin' },
+    { name: 'María López', email: 'maria@mail.com', role: 'Editor' },
+    { name: 'Carlos Ruiz', email: 'carlos@mail.com', role: 'Viewer' },
+    { name: 'Ana Torres', email: 'ana@mail.com', role: 'Admin' }
+  ];
+
 }

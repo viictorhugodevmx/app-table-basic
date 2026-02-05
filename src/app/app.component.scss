@@ -1,0 +1,75 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f5f7fb;
+}
+
+/* Page */
+.page {
+  padding: 24px;
+}
+
+h1 {
+  margin-bottom: 4px;
+}
+
+p {
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+/* Card */
+.table-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+/* Header */
+.table-header {
+  margin-bottom: 12px;
+}
+
+.table-header input {
+  width: 100%;
+  max-width: 260px;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-size: 13px;
+  color: #475569;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+td {
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.empty {
+  text-align: center;
+  color: #94a3b8;
+}
+
+.results-info {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #64748b;
+}
